@@ -1,10 +1,22 @@
-[![系统解剖学 · 挖空背诵 · 大题自测 · 考前冲刺](showcase/cover.jpg)](https://delermanboy.github.io/system-anatomy-memorize/)
+<a href="https://delermanboy.github.io/system-anatomy-memorize/"><img width="100%" src="reel/cover.jpg" alt="系统解剖学"></a>
 
-# 系统解剖学
+<p align="center"><a href="https://delermanboy.github.io/system-anatomy-memorize/"><img width="32.8%" src="reel/open.svg" alt="打开背诵页"></a><a href="https://delermanboy.github.io/system-anatomy-memorize/reel/#demo"><img width="32.8%" src="reel/play.svg" alt="颅骨图谱"></a><a href="https://delermanboy.github.io/system-anatomy-memorize/reel/#film"><img width="32.8%" src="reel/watch.svg" alt="短片 00:13"></a></p>
 
 把大题拆成关键词，再从记忆里补回来。
 
-**[↗ 在线体验](https://delermanboy.github.io/system-anatomy-memorize/)**　 ·　 [界面预览](#界面预览)　 ·　 [本地运行](#本地运行)
+## 从侧面看颅骨
+
+点选三个标记，找到额骨、颧骨和下颌骨。 [打开交互演示 ↗](https://delermanboy.github.io/system-anatomy-memorize/reel/#demo)
+
+<a href="https://delermanboy.github.io/system-anatomy-memorize/reel/#demo"><img width="100%" src="reel/interaction.gif" alt="从侧面看颅骨"></a>
+
+<sub>插画位置仅作复习提示，不代替标准解剖图谱。</sub>
+
+## 从骨学总论开始
+
+先看骨学总论的题干，再揭开关键词。切到输入模式，换一道题从头默写。 [观看 13 秒实录 ↗](https://delermanboy.github.io/system-anatomy-memorize/reel/#film)
+
+<a href="https://delermanboy.github.io/system-anatomy-memorize/reel/#film"><img width="100%" src="reel/live.gif" alt="打开挖空背诵 · 揭开关键词，再次隐藏 · 换一道题，尝试默写"></a>
 
 ## 把一道大题拆成三轮
 
@@ -14,13 +26,14 @@
 | 第二轮 · 回忆 | 在挖空模式里填关键词，揭开答案核对。 |
 | 第三轮 · 复述 | 打开大题模式，试着脱离提示完整作答。 |
 
-## 界面预览
+<details>
+<summary>展开原始界面截图</summary>
 
 | 挖空背诵 | 章节进度 |
 | :---: | :---: |
 | [![挖空背诵](showcase/detail.jpg)](showcase/detail.jpg) | [![章节进度](showcase/home.jpg)](showcase/home.jpg) |
 
-<sub>封面为主题插画，仅作视觉展示。上方两图为项目界面截图。</sub>
+</details>
 
 ## 本地运行
 
