@@ -1,6 +1,6 @@
 <a href="https://delermanboy.github.io/system-anatomy-memorize/"><img width="100%" src="reel/cover.jpg" alt="系统解剖学"></a>
 
-<p align="center"><a href="https://delermanboy.github.io/system-anatomy-memorize/"><img width="32.8%" src="reel/open.svg" alt="打开背诵页"></a><a href="https://delermanboy.github.io/system-anatomy-memorize/reel/#demo"><img width="32.8%" src="reel/play.svg" alt="颅骨图谱"></a><a href="https://delermanboy.github.io/system-anatomy-memorize/reel/#film"><img width="32.8%" src="reel/watch.svg" alt="短片 00:13"></a></p>
+<p align="center"><a href="https://delermanboy.github.io/system-anatomy-memorize/"><img width="32.8%" src="reel/open.svg" alt="打开背诵页"></a><a href="https://delermanboy.github.io/system-anatomy-memorize/reel/#demo"><img width="32.8%" src="reel/play.svg" alt="颅骨图谱"></a><a href="https://delermanboy.github.io/delermanboy/watch/system-anatomy-memorize/"><img width="32.8%" src="reel/watch.svg" alt="短片 00:13"></a></p>
 
 把大题拆成关键词，再从记忆里补回来。
 
@@ -46,3 +46,7 @@ python -m http.server 8000
 打开 [本地页面](http://localhost:8000/anatomy-memorize.html)。入口文件为 [`anatomy-memorize.html`](anatomy-memorize.html)。
 
 包含首页和大纲的线上演示使用 [main 分支](https://github.com/delermanboy/system-anatomy-memorize/tree/main)。默认分支保留原始版本。
+
+---
+
+<sub>[作品放映室](https://delermanboy.github.io/delermanboy/)　 /　 [全部 14 部短片](https://delermanboy.github.io/delermanboy/#works)　 ·　 接着看　[源头活水 ↗](https://delermanboy.github.io/delermanboy/watch/yuantoushuihuo/)</sub>
